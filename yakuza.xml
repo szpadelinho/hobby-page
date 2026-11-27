@@ -640,7 +640,7 @@
                 <protagonist ref="majima"/>
             </protagonists>
             <description>
-                A Sony Play Station 3 exclusive release, who saw a global debut. Dead Souls takes place in a non-canon timeline after the events of <link target="./games.html#y4">Yakuza 4</link>. It features a different style of gameplay - a third-person shooter. Four playable characters: <link target="./characters.html#kiryu">Kiryu Kazuma</link>, <link target="./characters.html#ryuji">Ryuji Goda</link>, <link target="./characters.html#akiyama">Shun Akiyama</link> and <link target="./characters.html#kiryu">Goro Majima</link>. The release follows the story of a zombie apocalypse that revolves around the protagonists trying to keep them and their loved ones safe while putting an end to this great danger.
+                A Sony Play Station 3 exclusive release, who saw a global debut. Dead Souls takes place in a non-canon timeline after the events of <link target="./games.html#y4">Yakuza 4</link>. It features a different style of gameplay - a third-person shooter. Four playable characters: <link target="./characters.html#kiryu">Kiryu Kazuma</link>, <link target="./characters.html#ryuji">Ryuji Goda</link>, <link target="./characters.html#akiyama">Shun Akiyama</link> and <link target="./characters.html#majima">Goro Majima</link>. The release follows the story of a zombie apocalypse that revolves around the protagonists trying to keep them and their loved ones safe while putting an end to this great danger.
             </description>
             <completed>yes</completed>
             <opinion>A fun and absurd story focused on an apocalypse-ruined Kamurocho</opinion>
@@ -900,7 +900,7 @@
                 PS4 PS5 X360 XONE PC
             </platforms>
             <protagonists>
-                <protagonist ref="ichiban"/>
+                <protagonist ref="kiryu"/>
             </protagonists>
             <description>
                 An interquel between <link target="./games.html#y7">Yakuza: Like a Dragon</link> and <link target="./games.html#y8">Like a Dragon: Infinite Wealth</link>, focusing on the story of <link target="characters.html#kiryu">Joryu</link>. The purpose of this release is to explain the further story and reasoning behind the "death" of <link target="characters.html#kiryu">Kiryu Kazuma</link>. The game's finale connects with the finale of <link target="./games.html#y7">Yakuza: Like a Dragon</link>. An emotional rollercoaster.

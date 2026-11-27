@@ -3,7 +3,7 @@
     <xs:element name="description" type="richTextType"/>
     <xs:element name="link" type="linkType"/>
     <xs:element name="image" type="imageType"/>
-    <xs:attribute name="id" type="shortTextType"/>
+    <xs:attribute name="id" type="xs:ID"/>
 
     <xs:element name="project">
         <xs:complexType>
@@ -39,47 +39,54 @@
         </xs:complexType>
     </xs:element>
 
+    <xs:complexType name="liteCharacterType">
+        <xs:group ref="characterNameGroup"/>
+    </xs:complexType>
+
     <xs:complexType name="characterType">
-        <xs:sequence>
-            <xs:group ref="characterNameGroup"/>
-            <xs:element name="nicknames" minOccurs="0" maxOccurs="1">
-                <xs:complexType>
-                    <xs:sequence>
-                        <xs:element name="nickname" type="xs:string" maxOccurs="unbounded"/>
-                    </xs:sequence>
-                </xs:complexType>
-            </xs:element>
-            <xs:group ref="mediaGroup"/>
-            <xs:element name="roles" minOccurs="0" maxOccurs="1">
-                <xs:complexType>
-                    <xs:sequence>
-                        <xs:element name="role" type="roleType" maxOccurs="unbounded"/>
-                    </xs:sequence>
-                </xs:complexType>
-            </xs:element>
-            <xs:element name="organisation" type="organisationType" minOccurs="0" maxOccurs="1"/>
-            <xs:element name="family" type="familyType" minOccurs="0" maxOccurs="1"/>
-            <xs:element ref="description"/>
-            <xs:element name="tattoo" type="tattooType" minOccurs="0" maxOccurs="1"/>
-            <xs:element name="franchise">
-                <xs:simpleType>
-                    <xs:restriction base="xs:string">
-                        <xs:minLength value="0"/>
-                        <xs:maxLength value="100"/>
-                    </xs:restriction>
-                </xs:simpleType>
-            </xs:element>
-            <xs:element name="opinion">
-                <xs:simpleType>
-                    <xs:restriction base="xs:string">
-                        <xs:minLength value="0"/>
-                        <xs:maxLength value="100"/>
-                    </xs:restriction>
-                </xs:simpleType>
-            </xs:element>
-        </xs:sequence>
-        <xs:attribute name="id" type="xs:ID" use="required"/>
-        <xs:attribute name="alive" type="logicType" use="required"/>
+        <xs:complexContent>
+            <xs:extension base="liteCharacterType">
+                <xs:sequence>
+                    <xs:element name="nicknames" minOccurs="0" maxOccurs="1">
+                        <xs:complexType>
+                            <xs:sequence>
+                                <xs:element name="nickname" type="xs:string" maxOccurs="unbounded"/>
+                            </xs:sequence>
+                        </xs:complexType>
+                    </xs:element>
+                    <xs:group ref="mediaGroup"/>
+                    <xs:element name="roles" minOccurs="0" maxOccurs="1">
+                        <xs:complexType>
+                            <xs:sequence>
+                                <xs:element name="role" type="roleType" maxOccurs="unbounded"/>
+                            </xs:sequence>
+                        </xs:complexType>
+                    </xs:element>
+                    <xs:element name="organisation" type="organisationType" minOccurs="0" maxOccurs="1"/>
+                    <xs:element name="family" type="familyType" minOccurs="0" maxOccurs="1"/>
+                    <xs:element ref="description"/>
+                    <xs:element name="tattoo" type="tattooType" minOccurs="0" maxOccurs="1"/>
+                    <xs:element name="franchise">
+                        <xs:simpleType>
+                            <xs:restriction base="xs:string">
+                                <xs:minLength value="0"/>
+                                <xs:maxLength value="100"/>
+                            </xs:restriction>
+                        </xs:simpleType>
+                    </xs:element>
+                    <xs:element name="opinion">
+                        <xs:simpleType>
+                            <xs:restriction base="xs:string">
+                                <xs:minLength value="0"/>
+                                <xs:maxLength value="100"/>
+                            </xs:restriction>
+                        </xs:simpleType>
+                    </xs:element>
+                </xs:sequence>
+                <xs:attribute ref="id" use="required"/>
+                <xs:attribute name="alive" type="logicType" use="required"/>
+            </xs:extension>
+        </xs:complexContent>
     </xs:complexType>
 
     <xs:complexType name="gameType">
@@ -174,11 +181,11 @@
                 </xs:simpleType>
             </xs:element>
         </xs:sequence>
-        <xs:attribute ref="id" use="optional"/>
+        <xs:attribute name="id" type="imageIdentifierType" use="optional"/>
     </xs:complexType>
 
     <xs:complexType name="linkType" mixed="true">
-        <xs:attribute name="target" type="xs:string" use="required"/>
+        <xs:attribute name="target" type="targetType" use="required"/>
     </xs:complexType>
 
     <xs:complexType name="richTextType" mixed="true">
@@ -248,12 +255,12 @@
     <xs:group name="mediaGroup">
         <xs:choice>
             <xs:sequence>
-                <xs:element name="image" type="imageType"/>
+                <xs:element ref="image"/>
                 <xs:element ref="link"/>
             </xs:sequence>
             <xs:sequence>
                 <xs:element ref="link"/>
-                <xs:element name="image" type="imageType"/>
+                <xs:element ref="image"/>
             </xs:sequence>
         </xs:choice>
     </xs:group>
@@ -271,12 +278,22 @@
         </xs:restriction>
     </xs:simpleType>
 
-    <xs:simpleType name="identifierType">
+    <xs:simpleType name="imageIdentifierType">
         <xs:union memberTypes="numericIdType textIdType"/>
     </xs:simpleType>
 
+    <xs:simpleType name="targetType">
+        <xs:union memberTypes="xs:IDREF xs:anyURI"/>
+    </xs:simpleType>
+
     <xs:simpleType name="platformListType">
-        <xs:list itemType="platformType"/>
+        <xs:restriction>
+            <xs:simpleType>
+                <xs:list itemType="platformType"/>
+            </xs:simpleType>
+            <xs:minLength value="1"/>
+            <xs:maxLength value="8"/>
+        </xs:restriction>
     </xs:simpleType>
 
     <xs:simpleType name="platformType">

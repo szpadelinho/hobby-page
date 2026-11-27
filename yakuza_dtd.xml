@@ -6,13 +6,13 @@
     <introduction>
         <text>This website is dedicated to one of my most favourite video game franchises of all time - Yakuza (originally called "Ryu Ga Gotoku" [Like a Dragon] in Japan). It is without a doubt a one of a kind collection of unique aesthetic and quite original storyline, including the gameplay style. It consists of 23 entries, including base products and remakes. Since the first release, which happened in the year 2005, we follow the story of a man - <link target="kiryu">Kiryu Kazuma</link>. He is the main protagonist of the whole series, who occurs in most of the games as the character we follow. The main timeline spans over 40 years. With that being said, the franchise points out the social and common problems in Japan due to the specific time period or cultural differations. The series became internationally successful after almost 10 years, with the release of <link target="y0">Yakuza 0</link>. It was a crucial point for the series, which allowed to "open" the series to the west, where previously some of the games have not even received an international release, with some of the reasons being the cultural difference and possible "cultural misunderstanding". The franchise itself became a huge "meme" itself, due to the humorous and absurd nature of some situations, including the cutscenes. Features a "beat-em-up" style of gameplay with a "sparkle" of RPG. However, since the release of the game <link target="y7">Yakuza: Like a Dragon</link>, the mainline gameplay style has changed to J-RPG, similiar to other franchises like Persona.</text>
         <image>
-            <source>https://static.wikia.nocookie.net/yakuza/images/a/ae/Y2_Kiryu_render.png</source>
+            <source>./img/intro/kiryu.png</source>
             <description>Kiryu Kazuma from Yakuza 2</description>
         </image>
     </introduction>
     <soundtrack>
         <image>
-            <source>https://static.wikia.nocookie.net/yakuza/images/3/3d/2d_yk_kigae_haruka03.png</source>
+            <source>./img/intro/haruka.png</source>
             <description>Haruka Sawamura in her idol suit from Yakuza 5</description>
         </image>
         <text>However, one of the most important elements of the series is the soundtrack itself. The production is heavily praised for the original approach and unique connection, creating a one of a kind atmopshere. With the help of legendary SEGA composer <link target="https://en.wikipedia.org/wiki/Hidenori_Shoji">Hidenori Shoji</link> and other notable composers, such as <link target="https://www.imdb.com/name/nm4912589/">Mitsuharu Fukuyama</link>, who created probably the biggest song in the franchise - <link target="https://www.youtube.com/watch?v=g3jCAyPai2Y">Baka Mitai</link> (eng. I was a fool). That concludes the fact, that the whole soundtrack in the franchise is original, apart from a few exceptions, where actual licensed songs were included in the game. Although most of these were only in the japanese versions of the release, it still should be a notable mention. Production ranges from genres like rock or metal, jazz, groove, ballads, enka, j-pop to even synthwave, disco and dubstep.</text>
@@ -20,13 +20,13 @@
     <symbols>
         <text>Through the series, we follow the stories of multiple protagonists. Even though every single person is unique, their problems are universal. Some of the stories hold universal truths or morals. Most notably, the series points out how self-destructive a human ego can be. At the same time, we can witness the strength of friendship, which can sound childish, yet realistically true.</text>
         <image>
-            <source>https://static.wikia.nocookie.net/yakuza/images/5/5d/Shun_Akiyama.png</source>
+            <source>./img/intro/akiyama.png</source>
             <description>Shun Akiyama of Yakuza 4</description>
         </image>
     </symbols>
     <morals>
         <image>
-            <source>https://static.wikia.nocookie.net/yakuza/images/f/f9/LADIW_-_Character_Render_-_Daigo_Dojima.png</source>
+            <source>./img/intro/daigo.png</source>
             <description>Daigo Dojima in his fisherman suit from Like a Dragon: Infinite Wealth</description>
         </image>
         <text>Some of the morals include traditional values, like family, which is probably the most important symbol. With the main protagonist being an orphan, including his future adoptive daughter, we realize what it means to be a family and what it takes to create one. This is also factual due to the fact <link target="kiryu">Kiryu</link> had his own orphanage in Okinawa. Although, with organisations like the Tojo Clan we also come to a realization how important respect is in our daily life.</text>
@@ -44,7 +44,7 @@
                 Kazuma Kiryu
             </link>
             <image>
-                <source>https://static.wikia.nocookie.net/yakuza/images/9/9e/2d_cf_jin_kiryu_okinawa.png</source>
+                <source>./img/character/kiryu.png</source>
                 <description>Image of Kiryu Kazuma</description>
             </image>
             <roles>
@@ -78,7 +78,7 @@
             <surname>Sawamura</surname>
             <link target="https://yakuza.fandom.com/wiki/Haruka_Sawamura">Haruka Sawamura</link>
             <image>
-                <source>https://static.wikia.nocookie.net/yakuza/images/9/99/Y3_-_Character_Render_-_Haruka_Sawamura_%28Tokyo%29.png</source>
+                <source>./img/character/haruka.png</source>
                 <description>Image of Haruka Sawamura</description>
             </image>
             <roles>
@@ -104,7 +104,7 @@
             </nicknames>
             <link target="https://yakuza.fandom.com/wiki/Goro_Majima">Goro Majima</link>
             <image>
-                <source>https://static.wikia.nocookie.net/yakuza/images/a/a2/Y3R-Render-Majima.png</source>
+                <source>./img/character/majima.png</source>
                 <description>Image of Goro Majima</description>
             </image>
             <roles>
@@ -139,7 +139,7 @@
             </nicknames>
             <link target="https://yakuza.fandom.com/wiki/Kaoru_Sayama">Kaoru Sayama</link>
             <image>
-                <source>https://static.wikia.nocookie.net/yakuza/images/a/a0/2d_cf_jin_sayama.png</source>
+                <source>./img/character/sayama.png</source>
                 <description>Image of Kaoru Sayama</description>
             </image>
             <roles>
@@ -167,7 +167,7 @@
             </nicknames>
             <link target="https://yakuza.fandom.com/wiki/Ryuji_Goda">Ryuji Goda</link>
             <image>
-                <source>https://static.wikia.nocookie.net/yakuza/images/9/92/Y2_Ryuji_render.png</source>
+                <source>./img/character/ryuji.png</source>
                 <description>Image of Ryuji Goda</description>
             </image>
             <roles>
@@ -201,7 +201,7 @@
             </nicknames>
             <link target="https://yakuza.fandom.com/wiki/Rikiya_Shimabukuro">Rikiya Shimabukuro</link>
             <image>
-                <source>https://static.wikia.nocookie.net/yakuza/images/d/d1/Y3R-Render-Rikiya.png</source>
+                <source>./img/character/rikiya.png</source>
                 <description>Image of Rikiya Shimabukuro</description>
             </image>
             <roles>
@@ -229,7 +229,7 @@
             </nicknames>
             <link target="https://yakuza.fandom.com/wiki/Yoshitaka_Mine">Yoshitaka Mine</link>
             <image>
-                <source>https://static.wikia.nocookie.net/yakuza/images/9/94/Y3R-Render-Mine.png</source>
+                <source>./img/character/mine.png</source>
                 <description>Image of Yoshitaka Mine</description>
             </image>
             <roles>
@@ -260,7 +260,7 @@
             </nicknames>
             <link target="https://yakuza.fandom.com/wiki/Shun_Akiyama">Shun Akiyama</link>
             <image>
-                <source>https://static.wikia.nocookie.net/yakuza/images/b/b8/2d_yk_kigae_akiyama00.png</source>
+                <source>./img/character/akiyama.png</source>
                 <description>Image of Shun Akiyama</description>
             </image>
             <roles>
@@ -285,7 +285,7 @@
             </nicknames>
             <link target="https://yakuza.fandom.com/wiki/Masayoshi_Tanimura">Masayoshi Tanimura</link>
             <image>
-                <source>https://static.wikia.nocookie.net/yakuza/images/d/dc/Masayoshi_%28Masa%29_Tanimura.png</source>
+                <source>./img/character/tanimura.png</source>
                 <description>Image of Masayoshi Tanimura</description>
             </image>
             <roles>
@@ -309,7 +309,7 @@
             </nicknames>
             <link target="https://yakuza.fandom.com/wiki/Taiga_Saejima">Taiga Saejima</link>
             <image>
-                <source>https://static.wikia.nocookie.net/yakuza/images/6/62/Taiga_Saejima.png</source>
+                <source>./img/character/saejima.png</source>
                 <description>Image of Taiga Saejima</description>
             </image>
             <roles>
@@ -336,12 +336,9 @@
         <character id="shinada" alive="yes">
             <name>Tatsuo</name>
             <surname>Shinada</surname>
-            <nicknames>
-                <nickname>18-Counts Saejima</nickname>
-            </nicknames>
             <link target="https://yakuza.fandom.com/wiki/Tatsuo_Shinada">Tatsuo Shinada</link>
             <image>
-                <source>https://static.wikia.nocookie.net/yakuza/images/f/f0/2d_yk_j_shinada.png</source>
+                <source>./img/character/shinada.png</source>
                 <description>Image of Tatsuo Shinada</description>
             </image>
             <roles>
@@ -359,7 +356,7 @@
             <surname>Dojima</surname>
             <link target="https://yakuza.fandom.com/wiki/Daigo_Dojima">Daigo Dojima</link>
             <image>
-                <source>https://static.wikia.nocookie.net/yakuza/images/5/54/Daigo_D%C5%8Djima_%28Yakuza_4%29.png</source>
+                <source>./img/character/daigo.png</source>
                 <description>Image of Daigo Dojima</description>
             </image>
             <roles>
@@ -390,7 +387,7 @@
             </nicknames>
             <link target="https://yakuza.fandom.com/wiki/Ichiban_Kasuga">Ichiban Kasuga</link>
             <image>
-                <source>https://static.wikia.nocookie.net/yakuza/images/2/28/YLAD_-_Character_Render_-_Ichiban_Kasuga_%282019%29.png</source>
+                <source>./img/character/ichiban.png</source>
                 <description>Image of Ichiban Kasuga</description>
             </image>
             <roles>
@@ -416,7 +413,7 @@
             <surname>Yagami</surname>
             <link target="https://yakuza.fandom.com/wiki/Takayuki_Yagami">Takayuki Yagami</link>
             <image>
-                <source>https://static.wikia.nocookie.net/yakuza/images/2/2b/Takayuki_%28Tak%29_Yagami_02.png</source>
+                <source>./img/character/yagami.png</source>
                 <description>Image of Takayuki Yagami</description>
             </image>
             <roles>
@@ -438,7 +435,7 @@
             <surname>Kaito</surname>
             <link target="https://yakuza.fandom.com/wiki/Masaharu_Kaito">Masaharu Kaito</link>
             <image>
-                <source>https://static.wikia.nocookie.net/yakuza/images/3/32/LJ_-_Character_Render_-_Masaharu_Kaito_%28Headshot%29.png</source>
+                <source>./img/character/kaito.png</source>
                 <description>Image of Masaharu Kaito</description>
             </image>
             <roles>
@@ -464,7 +461,7 @@
             </nicknames>
             <link target="https://yakuza.fandom.com/wiki/Tatsuya_Ukyo">Tatsuya Ukyo</link>
             <image>
-                <source>https://static.wikia.nocookie.net/yakuza/images/9/97/Tatsuya_Uky%C5%8D.jpg</source>
+                <source>./img/character/tatsuya.png</source>
                 <description>Image of Tatsuya Ukyo</description>
             </image>
             <description>
@@ -482,7 +479,7 @@
             </nicknames>
             <link target="https://yakuza.fandom.com/wiki/Makoto_Daito">Makoto Daito</link>
             <image>
-                <source>https://static.wikia.nocookie.net/yakuza/images/a/af/STH_-_Poster.jpg</source>
+                <source>./img/character/daito.png</source>
                 <description>Image of Makoto Daito</description>
             </image>
             <roles>
@@ -507,7 +504,7 @@
             <title>Yakuza</title>
             <year>2005</year>
             <image>
-                <source>https://static.wikia.nocookie.net/yakuza/images/c/c0/Y1_-_Logo.png</source>
+                <source>./img/logo/y1.png</source>
                 <description>Logo of Yakuza (2005)</description>
             </image>
             <link target="https://yakuza.fandom.com/wiki/Yakuza">Yakuza</link>
@@ -527,7 +524,7 @@
             <title>Yakuza 2</title>
             <year>2006</year>
             <image>
-                <source>https://static.wikia.nocookie.net/yakuza/images/0/09/Y2_-_Logo.png</source>
+                <source>./img/logo/y2.png</source>
                 <description>Logo of Yakuza 2 (2006)</description>
             </image>
             <link target="https://yakuza.fandom.com/wiki/Yakuza_2">Yakuza 2</link>
@@ -547,7 +544,7 @@
             <title>Ryu Ga Gotoku: Kenzan!</title>
             <year>2008</year>
             <image>
-                <source>https://static.wikia.nocookie.net/yakuza/images/7/7c/RGGK%21_-_Logo.png</source>
+                <source>./img/logo/rggk.png</source>
                 <description>Ryu Ga Gotoku Kenzan! (2008)</description>
             </image>
             <link target="https://yakuza.fandom.com/wiki/Ryu_Ga_Gotoku_Kenzan!">Ryu Ga Gotoku Kenzan!</link>
@@ -566,7 +563,7 @@
             <title>Yakuza 3</title>
             <year>2009</year>
             <image>
-                <source>https://static.wikia.nocookie.net/yakuza/images/1/1f/Y3_-_Logo.png</source>
+                <source>./img/logo/y3.png</source>
                 <description>Logo of Yakuza 3 (2009)</description>
             </image>
             <link target="https://yakuza.fandom.com/wiki/Yakuza_3">Yakuza 3</link>
@@ -586,7 +583,7 @@
             <title>Yakuza 4</title>
             <year>2010</year>
             <image>
-                <source>https://static.wikia.nocookie.net/yakuza/images/1/14/Y4_-_Logo.png</source>
+                <source>./img/logo/y4.png</source>
                 <description>Logo of Yakuza 4 (2010)</description>
             </image>
             <link target="https://yakuza.fandom.com/wiki/Yakuza_4">Yakuza 4</link>
@@ -609,7 +606,7 @@
             <title>Kurohyou: Ryu Ga Gotoku Shinsho</title>
             <year>2010</year>
             <image>
-                <source>https://cdn2.steamgriddb.com/logo_thumb/9670c7ffe205da4e538326c9691fa4f2.png</source>
+                <source>./img/logo/k1.png</source>
                 <description>Logo of Kurohyou: Ryu Ga Gotoku Shinsho (2010)</description>
             </image>
             <link target="https://yakuza.fandom.com/wiki/Kurohyou:_Ryu_Ga_Gotoku_Shinsho">Kurohyou: Ryu Ga Gotoku Shinsho</link>
@@ -628,7 +625,7 @@
             <title>Yakuza: Dead Souls</title>
             <year>2011</year>
             <image>
-                <source>https://cdn2.steamgriddb.com/logo/0a4bcba1b83ac7ae756cbe8ff5aa46fd.png</source>
+                <source>./img/logo/yds.png</source>
                 <description>Logo of Yakuza: Dead Souls (2011)</description>
             </image>
             <link target="https://yakuza.fandom.com/wiki/Yakuza:_Dead_Souls">Yakuza: Dead Souls</link>
@@ -642,7 +639,7 @@
                 <protagonist ref="majima"/>
             </protagonists>
             <description>
-                A Sony Play Station 3 exclusive release, who saw a global debut. Dead Souls takes place in a non-canon timeline after the events of <link target="y4">Yakuza 4</link>. It features a different style of gameplay - a third-person shooter. Four playable characters: <link target="kiryu">Kiryu Kazuma</link>, <link target="ryuji">Ryuji Goda</link>, <link target="akiyama">Shun Akiyama</link> and <link target="kiryu">Goro Majima</link>. The release follows the story of a zombie apocalypse that revolves around the protagonists trying to keep them and their loved ones safe while putting an end to this great danger.
+                A Sony Play Station 3 exclusive release, who saw a global debut. Dead Souls takes place in a non-canon timeline after the events of <link target="y4">Yakuza 4</link>. It features a different style of gameplay - a third-person shooter. Four playable characters: <link target="kiryu">Kiryu Kazuma</link>, <link target="ryuji">Ryuji Goda</link>, <link target="akiyama">Shun Akiyama</link> and <link target="majima">Goro Majima</link>. The release follows the story of a zombie apocalypse that revolves around the protagonists trying to keep them and their loved ones safe while putting an end to this great danger.
             </description>
             <completed>yes</completed>
             <opinion>A fun and absurd story focused on an apocalypse-ruined Kamurocho</opinion>
@@ -651,7 +648,7 @@
             <title>Kurohyo 2: Ryu Ga Gotoku Ashura-hen</title>
             <year>2012</year>
             <image>
-                <source>https://cdn2.steamgriddb.com/logo/60438b39047b64189d7cc0a6f7dd5df8.png</source>
+                <source>./img/logo/k2.png</source>
                 <description>Logo of Kurohyo 2: Ryu Ga Gotoku Ashura-hen (2012)</description>
             </image>
             <link target="https://yakuza.fandom.com/wiki/Kurohyou_2:_Ryu_Ga_Gotoku_Ashura-hen">Kurohyou 2: Ryu Ga Gotoku Ashura-hen</link>
@@ -670,7 +667,7 @@
             <title>Yakuza 5</title>
             <year>2012</year>
             <image>
-                <source>https://static.wikia.nocookie.net/yakuza/images/e/e0/Y5_-_Logo.png</source>
+                <source>./img/logo/y5.png</source>
                 <description>Logo of Yakuza 5 (2012)</description>
             </image>
             <link target="https://yakuza.fandom.com/wiki/Yakuza_5">Yakuza 5</link>
@@ -694,7 +691,7 @@
             <title>Ryu Ga Gotoku Ishin!</title>
             <year>2014</year>
             <image>
-                <source>https://static.wikia.nocookie.net/yakuza/images/2/21/RGGI%21_-_Logo.png</source>
+                <source>./img/logo/rggi.png</source>
                 <description>Logo of Ryu Ga Gotoku Ishin! (2014)</description>
             </image>
             <link target="https://yakuza.fandom.com/wiki/Ryu_Ga_Gotoku_Ishin!">Ryu Ga Gotoku Ishin!</link>
@@ -713,7 +710,7 @@
             <title>Yakuza 0</title>
             <year>2015</year>
             <image>
-                <source>https://static.wikia.nocookie.net/yakuza/images/7/75/Y0_-_Logo.png</source>
+                <source>./img/logo/y0.png</source>
                 <description>Logo of Yakuza 0 (2015)</description>
             </image>
             <link target="https://yakuza.fandom.com/wiki/Yakuza_0">Yakuza 0</link>
@@ -734,7 +731,7 @@
             <title>Yakuza Kiwami</title>
             <year>2016</year>
             <image>
-                <source>https://static.wikia.nocookie.net/yakuza/images/e/ef/YK1_-_Logo.png</source>
+                <source>./img/logo/yk1.png</source>
                 <description>Logo of Yakuza Kiwami (2016)</description>
             </image>
             <link target="https://yakuza.fandom.com/wiki/Yakuza_Kiwami">Yakuza Kiwami</link>
@@ -754,7 +751,7 @@
             <title>Yakuza 6</title>
             <year>2016</year>
             <image>
-                <source>https://static.wikia.nocookie.net/yakuza/images/0/00/Y6_-_Logo.png</source>
+                <source>./img/logo/y6.png</source>
                 <description>Logo of Yakuza 6 (2016)</description>
             </image>
             <link target="https://yakuza.fandom.com/wiki/Yakuza_6">Yakuza 6</link>
@@ -774,7 +771,7 @@
             <title>Yakuza Kiwami 2</title>
             <year>2017</year>
             <image>
-                <source>https://cdn2.steamgriddb.com/logo/60438b39047b64189d7cc0a6f7dd5df8.png</source>
+                <source>./img/logo/yk2.png</source>
                 <description>Logo of Yakuza Kiwami 2 (2017)</description>
             </image>
             <link target="https://yakuza.fandom.com/wiki/Yakuza_Kiwami_2">Yakuza Kiwami 2</link>
@@ -790,11 +787,11 @@
             <completed>yes</completed>
             <opinion>A safe play with poor adaptations, unsatisfying remake</opinion>
         </game>
-        <game id="jg" type="spinoff" global="yes">
+        <game id="jg1" type="spinoff" global="yes">
             <title>Judgment</title>
             <year>2018</year>
             <image>
-                <source>https://static.wikia.nocookie.net/yakuza/images/3/30/J1_-_Logo.png</source>
+                <source>./img/logo/jg.png</source>
                 <description>Logo of Judgment (2018)</description>
             </image>
             <link target="https://yakuza.fandom.com/wiki/Judgment">Judgment</link>
@@ -814,7 +811,7 @@
             <title>Yakuza: Like a Dragon</title>
             <year>2020</year>
             <image>
-                <source>https://static.wikia.nocookie.net/yakuza/images/0/0a/YLAD_-_Logo.png</source>
+                <source>./img/logo/y7.png</source>
                 <description>Logo of Yakuza: Like a Dragon (2020)</description>
             </image>
             <link target="https://yakuza.fandom.com/wiki/Yakuza:Like_a_Dragon">Yakuza: Like a Dragon</link>
@@ -834,7 +831,7 @@
             <title>Lost Judgment</title>
             <year>2021</year>
             <image>
-                <source>https://static.wikia.nocookie.net/yakuza/images/0/05/LJ_-_Logo.png</source>
+                <source>./img/logo/lj.png</source>
                 <description>Logo of Lost Judgment (2021)</description>
             </image>
             <link target="https://yakuza.fandom.com/wiki/Lost_Judgment">Lost Judgment</link>
@@ -854,7 +851,7 @@
             <title>The Kaito Files</title>
             <year>2022</year>
             <image>
-                <source>https://cdn2.steamgriddb.com/logo_thumb/ec3cd5de78196a9a6c8bd1c020f7f43e.png</source>
+                <source>./img/logo/tkf.png</source>
                 <description>Logo of Lost Judgment: The Kaito Files (2022)</description>
             </image>
             <link target="https://yakuza.fandom.com/wiki/Lost_Judgment#The_Kaito_Files">The Kaito Files</link>
@@ -874,7 +871,7 @@
             <title>Like a Dragon: Ishin!</title>
             <year>2023</year>
             <image>
-                <source>https://static.wikia.nocookie.net/yakuza/images/3/37/LADI%21_-_Logo.png</source>
+                <source>./img/logo/ladi.png</source>
                 <description>Logo of Like a Dragon: Ishin! (2023)</description>
             </image>
             <link target="https://yakuza.fandom.com/wiki/Like_a_Dragon:_Ishin!">Like a Dragon: Ishin!</link>
@@ -894,8 +891,8 @@
             <title>Like a Dragon Gaiden: The Man Who Erased His Name</title>
             <year>2023</year>
             <image>
-                <source>https://cdn2.steamgriddb.com/logo/f3dcc63e62d341ce8ab1f53c40cf230c.png</source>
-                <description>Like a Dragon Gaiden: The Man Who Erased His Name (2020)</description>
+                <source>./img/logo/ladg.png</source>
+                <description>Like a Dragon Gaiden: The Man Who Erased His Name (2023)</description>
             </image>
             <link target="https://yakuza.fandom.com/wiki/Like_a_Dragon_Gaiden:_The_Man_Who_Erased_His_Name">Like a Dragon Gaiden: The Man Who Erased His Name</link>
             <platforms>
@@ -914,7 +911,7 @@
             <title>Like a Dragon: Infinite Wealth</title>
             <year>2024</year>
             <image>
-                <source>https://static.wikia.nocookie.net/yakuza/images/5/54/LAD8_-_Logo.png</source>
+                <source>./img/logo/y8.png</source>
                 <description>Logo of Like a Dragon: Infinite Wealth (2024)</description>
             </image>
             <link target="https://yakuza.fandom.com/wiki/Like_a_Dragon:_Infinite_Wealth">Like a Dragon: Infinite Wealth</link>
@@ -926,7 +923,7 @@
                 <protagonist ref="kiryu"/>
             </protagonists>
             <description>
-                A sequel of <link target="ylad">Yakuza: Like a Dragon</link> with dual protagonists: <link target="kiryu">Kiryu Kazuma</link> and <link target="ichiban">Ichiban Kasuga</link>. With <link target="ichiban">Ichiban</link> seeking his mother, he travels to Honolulu, where he meets <link target="kiryu">Kazuma</link>. With similiar, yet different objectives, they connect their powers and help each other out. The grand finale consists of <link target="ichiban">Kasuga</link> fighting inequality and a great danger, while a terminally ill <link target="kiryu">Kiryu</link> stands face-to-face with his past. Probably the largest storyline in the series.
+                A sequel of <link target="y7">Yakuza: Like a Dragon</link> with dual protagonists: <link target="kiryu">Kiryu Kazuma</link> and <link target="ichiban">Ichiban Kasuga</link>. With <link target="ichiban">Ichiban</link> seeking his mother, he travels to Honolulu, where he meets <link target="kiryu">Kazuma</link>. With similiar, yet different objectives, they connect their powers and help each other out. The grand finale consists of <link target="ichiban">Kasuga</link> fighting inequality and a great danger, while a terminally ill <link target="kiryu">Kiryu</link> stands face-to-face with his past. Probably the largest storyline in the series.
             </description>
             <completed>yes</completed>
             <opinion>Connecting two protagonists and two generations into a one, major happening</opinion>
@@ -935,7 +932,7 @@
             <title>Like a Dragon: Pirate Yakuza in Hawaii</title>
             <year>2025</year>
             <image>
-                <source>https://static.wikia.nocookie.net/yakuza/images/b/b9/LADPYIH_-_Logo.png</source>
+                <source>./img/logo/ladpyih.png</source>
                 <description>Logo of Like a Dragon: Pirate Yakuza in Hawaii (2025)</description>
             </image>
             <link target="https://yakuza.fandom.com/wiki/Like_a_Dragon:_Pirate_Yakuza_in_Hawaii">Like a Dragon: Pirate Yakuza in Hawaii</link>
@@ -991,7 +988,7 @@
             <completed>yes</completed>
             <opinion>A small, bonus game showing the backstory of Yakuza Kiwami 3 main antagonist, Yoshitaka Mine</opinion>
         </game>
-        <game id="STH" type="spinoff" global="yes">
+        <game id="sth" type="spinoff" global="yes">
             <title>STRANGER THAN HEAVEN</title>
             <year>2027</year>
             <image>
@@ -1014,99 +1011,99 @@
     </games>
     <gallery>
         <image id="y1">
-            <source>https://static.wikia.nocookie.net/yakuza/images/f/f4/Wallpaper4_yakuza_8386469407_o.jpg</source>
+            <source>./img/gallery/y1.png</source>
             <description>Japanese poster of Yakuza, featuring Kazuma</description>
         </image>
         <image id="y2">
-            <source>https://static.wikia.nocookie.net/yakuza/images/5/5a/Newyear_1280.jpg</source>
+            <source>./img/gallery/y2.png</source>
             <description>Official art of Yakuza 2, featuring Kazuma and Ryuji</description>
         </image>
         <image id="rggk">
-            <source>https://static.wikia.nocookie.net/yakuza/images/a/aa/Kenzan_kiryuv01l.jpg</source>
+            <source>./img/gallery/rggk.png</source>
             <description>Art of Kenzan! featuring Kiryu Kazumanosuke</description>
         </image>
         <image id="y3">
-            <source>https://static.wikia.nocookie.net/yakuza/images/7/76/Pic02.png</source>
+            <source>./img/gallery/y3.png</source>
             <description>Official art featuring the main characters of Yakuza 3</description>
         </image>
         <image id="y4">
-            <source>https://static.wikia.nocookie.net/yakuza/images/6/60/8-100P61KH1.png</source>
+            <source>./img/gallery/y4.png</source>
             <description>The four Yakuza</description>
         </image>
         <image id="k1">
-            <source>https://static.wikia.nocookie.net/yakuza/images/f/f4/Wallpaper4_yakuza_8386469407_o.jpg</source>
+            <source>./img/gallery/k1.png</source>
             <description>Tatsuya Ukyo of Kurohyou</description>
         </image>
         <image id="yds">
-            <source>https://static.wikia.nocookie.net/yakuza/images/c/c1/Twitter_04bg.jpg</source>
+            <source>./img/gallery/yds.png</source>
             <description>Yakuza Dead Souls promotional Twitter poster</description>
         </image>
         <image id="k2">
-            <source>https://static.wikia.nocookie.net/yakuza/images/1/1a/Wp01dh_1920_1200.jpg</source>
+            <source>./img/gallery/k2.png</source>
             <description>Promotional poster of Kurohyou 2 featuring Tatsuya Ukyo</description>
         </image>
         <image id="y5">
-            <source>https://static.wikia.nocookie.net/yakuza/images/8/8e/Yakuza5_screens2_0001_8391602680_o.jpg</source>
+            <source>./img/gallery/y5.png</source>
             <description>A screenshot from Yakuza 5, featuring Goro Majima and Taiga Saejima</description>
         </image>
         <image id="rggi">
-            <source>https://static.wikia.nocookie.net/yakuza/images/0/0d/Sakamoto_heading_home.png</source>
+            <source>./img/gallery/rggi.png</source>
             <description>Sakamoto Ryoma going back home in RGG: Ishin!</description>
         </image>
         <image id="y0">
-            <source>https://static.wikia.nocookie.net/yakuza/images/2/22/20190727232948_1.jpg</source>
+            <source>./img/gallery/y0.png</source>
             <description>A screenshot from Yakuza 0, featuring Akira Nishikiyama and Kiryu Kazuma</description>
         </image>
         <image id="yk1">
-            <source>https://static.wikia.nocookie.net/yakuza/images/9/93/Yakuza_kiwami_entete.jpg</source>
+            <source>./img/gallery/yk1.png</source>
             <description>Screenshot taken from the install screen of Yakuza Kiwami, featuring Akira Nishikiyama and Kiryu Kazuma</description>
         </image>
         <image id="y6">
-            <source>https://static.wikia.nocookie.net/yakuza/images/f/f5/Y6Review_001-noscale.jpg</source>
+            <source>./img/gallery/y6.png</source>
             <description>Takumi Someya and Kiryu Kazuma in Yakuza 6</description>
         </image>
         <image id="yk2">
-            <source>https://static.wikia.nocookie.net/yakuza/images/5/58/927380_screenshots_20200229202847_1.jpg</source>
+            <source>./img/gallery/yk2.png</source>
             <description>Kaoru Sayama and Ryuji Goda in Yakuza Kiwami 2</description>
         </image>
-        <image id="jg">
-            <source>https://static.wikia.nocookie.net/yakuza/images/2/24/J1_Yagami.png</source>
+        <image id="jg1">
+            <source>./img/gallery/jg.png</source>
             <description>Takayuki Yagami in the remastered version of Judgment</description>
         </image>
         <image id="y7">
-            <source>https://static.wikia.nocookie.net/yakuza/images/6/61/YLAD_-_Steam_Trading_Card_-_The_Party.jpg</source>
+            <source>./img/gallery/y7.png</source>
             <description>'The Party' poster taken from Steam trading card of Yakuza: Like a Dragon</description>
         </image>
         <image id="jg2">
-            <source>https://static.wikia.nocookie.net/yakuza/images/4/43/LJ_Opening_Yagami_%281%29.jpg</source>
+            <source>./img/gallery/lj.png</source>
             <description>Takayuki Yagami in Lost Judgment</description>
         </image>
         <image id="ladi">
-            <source>https://static.wikia.nocookie.net/yakuza/images/c/c7/LADI%21_-_Character_Gallery_-_Sakamoto_Ryoma_01.png</source>
+            <source>./img/gallery/ladi.png</source>
             <description>Sakamoto Ryoma seen in the trailer of Like a Dragon: Ishin!</description>
         </image>
         <image id="ladg">
-            <source>https://static.wikia.nocookie.net/yakuza/images/a/ac/Kiryu_fighting_with_Agent_style.png</source>
+            <source>./img/gallery/ladg.png</source>
             <description>Joryu using Agent style in Like a Dragon Gaiden: The Man Who Erased His Name</description>
         </image>
         <image id="y8">
-            <source>https://static.wikia.nocookie.net/yakuza/images/7/73/IW_Saejima_Majima_Daigo.jpg</source>
+            <source>./img/gallery/y8.png</source>
             <description>Taiga Saejima, Majima Goro and Daigo Dojima in Like a Dragon: Infinite Wealth</description>
         </image>
         <image id="ladpyih">
-            <source>https://static.wikia.nocookie.net/yakuza/images/0/0e/Captain_Majima_Steam_Background.png</source>
+            <source>./img/gallery/ladpyih.png</source>
             <description>Steam background featuring Goro Majima of Like a Dragon: Pirate Yakuza in Hawaii</description>
         </image>
         <image id="yk3">
-            <source>https://static.wikia.nocookie.net/yakuza/images/1/11/Kiryu_and_kids_Kiwami_3.jpg</source>
+            <source>./img/gallery/yk3.png</source>
             <description>Kiryu Kazuma with the children in Yakuza Kiwami 3</description>
         </image>
         <image id="dt">
-            <source>https://static.wikia.nocookie.net/yakuza/images/e/e1/YK3_Mine_beats_Kanda.jpg</source>
+            <source>./img/gallery/dt.png</source>
             <description>Yoshitaka Mine and Tsuyoshi Kanda in Yakuza Kiwami 3/Dark Ties</description>
         </image>
-        <image id="STH">
-            <source>https://static.wikia.nocookie.net/yakuza/images/b/bd/1965_Stranger_Than_Heaven.jpg</source>
+        <image id="sth">
+            <source>./img/gallery/sth.png</source>
             <description>Promotional art of STRANGER THAN HEAVEN, featuring Kamurocho (Shinjuku)</description>
         </image>
     </gallery>

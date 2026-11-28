@@ -680,7 +680,7 @@
                 <protagonist ref="shinada"/>
             </protagonists>
             <description>
-                With the addition of <link target="shinada">Tatsuo Shinada</link>, we receive a much deeper and complex story of five protagonsits: <link target="shinada">Tatsuo Shinada</link>, <link target="kiryu">Kiryu Kazuma</link>, <link target="akiyama">Shun Akiyama</link>, <link target="saejima">Taiga Saejima</link> and <link target="haruka">Haruka Sawamura</link>. Possibly one of the most well-written entries on the list. A retired baseballer, former yakuza, money launderer, prisoner and an idol -  will everyone overcome their biggest struggles and achieve their <emphasis>dream</emphasis>?
+                With the addition of <link target="shinada">Tatsuo Shinada</link>, we receive a much deeper and complex story of five protagonsits: <link target="shinada">Tatsuo Shinada</link>, <link target="kiryu">Kiryu Kazuma</link>, <link target="akiyama">Shun Akiyama</link>, <link target="saejima">Taiga Saejima</link> and <link target="haruka">Haruka Sawamura</link>. Possibly one of the most well-written entries on the list. A retired baseballer, former yakuza, money launderer, prisoner and an idol -  will everyone overcome their biggest struggles and achieve their <important>dream</important>?
             </description>
             <completed>yes</completed>
             <opinion>Now with five protagonists!</opinion>
@@ -789,7 +789,7 @@
             <title>Judgment</title>
             <year>2018</year>
             <image>
-                <source>./img/logo/jg.png</source>
+                <source>./img/logo/jg1.png</source>
                 <description>Logo of Judgment (2018)</description>
             </image>
             <link target="https://yakuza.fandom.com/wiki/Judgment">Judgment</link>
@@ -829,7 +829,7 @@
             <title>Lost Judgment</title>
             <year>2021</year>
             <image>
-                <source>./img/logo/lj.png</source>
+                <source>./img/logo/jg2.png</source>
                 <description>Logo of Lost Judgment (2021)</description>
             </image>
             <link target="https://yakuza.fandom.com/wiki/Lost_Judgment">Lost Judgment</link>
@@ -1065,15 +1065,15 @@
             <description>Kaoru Sayama and Ryuji Goda in Yakuza Kiwami 2</description>
         </image>
         <image id="jg1">
-            <source>./img/gallery/jg.png</source>
-            <description>Takayuki Yagami in the remastered version of Judgment</description>
+            <source>./img/gallery/jg1.png</source>
+            <description>Masaharu Kaito and Takayuki Yagami from Judgment</description>
         </image>
         <image id="y7">
             <source>./img/gallery/y7.png</source>
             <description>'The Party' poster taken from Steam trading card of Yakuza: Like a Dragon</description>
         </image>
         <image id="jg2">
-            <source>./img/gallery/lj.png</source>
+            <source>./img/gallery/jg2.png</source>
             <description>Takayuki Yagami in Lost Judgment</description>
         </image>
         <image id="ladi">

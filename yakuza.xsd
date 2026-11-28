@@ -191,7 +191,7 @@
     <xs:complexType name="richTextType" mixed="true">
         <xs:choice minOccurs="0" maxOccurs="unbounded">
             <xs:element ref="link"/>
-            <xs:element name="emphasis" type="xs:string"/>
+            <xs:element name="important" type="xs:string"/>
         </xs:choice>
     </xs:complexType>
 

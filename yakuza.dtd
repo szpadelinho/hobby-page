@@ -1,7 +1,7 @@
 <!ENTITY % logicType "yes | no">
 <!ENTITY % releaseType "mainline | spinoff">
 
-<!ELEMENT description (#PCDATA | link | emphasis)*>
+<!ELEMENT description (#PCDATA | link | important)*>
 <!ELEMENT title (#PCDATA)>
 
 <!ELEMENT project (title, introduction, soundtrack, symbols, morals, characters, games, gallery)>
@@ -65,4 +65,4 @@
     target CDATA #REQUIRED
 >
 
-<!ELEMENT emphasis (#PCDATA)>
+<!ELEMENT important (#PCDATA)>
